@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp"
+    >
+    <!-- Tandaan: Ang background="@drawable/bg_card" ay kailangan ng isang existing drawable resource. -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- 1. QUIZ TITLE -->
+        <TextView
+            android:id="@+id/tvQuizTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Quiz Title Placeholder"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black" />
+
+        <TextView
+            android:id="@+id/tvQuizClassDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="[Section] Subject Title (Course)"
+            android:textSize="14sp"
+            android:textColor="@color/design_default_color_primary_dark"
+            android:textStyle="italic"
+            android:paddingTop="2dp"
+            android:ellipsize="end"/>
+
+        <!-- 2. DATE, TIME, and STATUS (Ito ang tvQuizDateTime na ginagamit natin) -->
+        <TextView
+            android:id="@+id/tvQuizDateTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Status: 📝 DRAFT (No Time Set)"
+            android:textSize="14sp"
+            android:textColor="@android:color/darker_gray"
+            android:paddingTop="4dp"
+            android:maxLines="3"
+            android:ellipsize="end"/>
+
+        <!-- 3. ACTION BUTTONS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:layout_marginTop="12dp"
+            android:weightSum="4">
+
+            <!-- EDIT / VIEW Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEditQuiz"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Edit"
+                android:layout_marginEnd="4dp" />
+
+            <!-- SET TIME / UPDATE TIME Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSetTime"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Set Time"
+                android:layout_marginEnd="4dp" />
+
+            <!-- PUBLISH / UNPUBLISH Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPublishToggle"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Publish"
+                android:layout_marginEnd="4dp" />
+
+            <!-- DELETE Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDeleteQuiz"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Delete" />
+
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
